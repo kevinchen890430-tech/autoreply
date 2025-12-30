@@ -1,0 +1,5 @@
+{
+  "name": "InstaFlow 自動回覆機器人",
+  "description": "一個參考 ManyChat 的專業 Instagram 自動化儀表板。設定關鍵字觸發、透過 AI 協助管理自動回覆，並進行即時互動模擬。",
+  "requestFramePermissions": []
+}
